@@ -1,0 +1,98 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Espresso",
+      "name_en": "Coffee & Espresso",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Klassischer italienischer Espresso",
+          "description_en": "Classic Italian espresso"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso mit aufgeschäumter Milch",
+          "description_en": "Espresso with steamed milk"
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Geschichteter Milchkaffee",
+          "description_en": "Layered milk coffee"
+        },
+        {
+          "name": "Türkischer Kaffee",
+          "description": "Traditionell zubereiteter Mokka",
+          "description_en": "Traditional Turkish coffee"
+        }
+      ]
+    },
+    {
+      "name": "Tee",
+      "name_en": "Tea",
+      "items": [
+        {
+          "name": "Schwarzer Tee",
+          "description": "Große Auswahl verschiedener Sorten",
+          "description_en": "Wide selection of black teas"
+        },
+        {
+          "name": "Grüner Tee",
+          "description": "Feine grüne Teesorten",
+          "description_en": "Fine green tea varieties"
+        },
+        {
+          "name": "Kräutertee",
+          "description": "Natürliche Kräutermischungen",
+          "description_en": "Natural herbal blends"
+        },
+        {
+          "name": "Früchtetee",
+          "description": "Aromatische Früchteteemischungen",
+          "description_en": "Aromatic fruit tea blends"
+        }
+      ]
+    },
+    {
+      "name": "Albanische Spezialitäten",
+      "name_en": "Albanian Specialties",
+      "items": [
+        {
+          "name": "Burek",
+          "description": "Traditionelles Blätterteiggebäck mit Füllung",
+          "description_en": "Traditional filled pastry"
+        },
+        {
+          "name": "Baklava",
+          "description": "Süßes Gebäck mit Nüssen und Honig",
+          "description_en": "Sweet pastry with nuts and honey"
+        },
+        {
+          "name": "Byrek me Djathë",
+          "description": "Käse-Börek nach albanischer Art",
+          "description_en": "Albanian-style cheese börek"
+        }
+      ]
+    },
+    {
+      "name": "Erfrischungen",
+      "name_en": "Refreshments",
+      "items": [
+        {
+          "name": "Hausgemachte Limonade",
+          "description": "Frisch zubereitete Limonaden",
+          "description_en": "Freshly made lemonades"
+        },
+        {
+          "name": "Fruchtsäfte",
+          "description": "100% natürliche Fruchtsäfte",
+          "description_en": "100% natural fruit juices"
+        },
+        {
+          "name": "Ayran",
+          "description": "Erfrischendes Joghurtgetränk",
+          "description_en": "Refreshing yogurt drink"
+        }
+      ]
+    }
+  ]
+}

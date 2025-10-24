@@ -1,0 +1,20 @@
+{
+  "google_rating": "5.0/5",
+  "total_reviews": "Based on available data",
+  "reviews": [
+    {
+      "author": "Google Reviewer",
+      "rating": 5,
+      "text": "Große Auswahl an Teesorten und guter Kaffee. Perfekt zum allein speisen!",
+      "date": "2024",
+      "language": "de"
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Allein speisen",
+    "Gemütliche Atmosphäre",
+    "Authentische albanische/illyrische Kultur"
+  ]
+}
